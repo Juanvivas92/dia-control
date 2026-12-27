@@ -1,0 +1,8 @@
+body {
+  -webkit-tap-highlight-color: transparent;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.done-text {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
